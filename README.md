@@ -13,7 +13,7 @@ clean architecture, automated tests, security by default and software that is ea
 | Area | Tools |
 |---|---|
 | **Frontend** | React · Next.js · Redux · Tailwind CSS · Vitest · Testing Library |
-| **Backend** | Node.js · NestJS · Rust (Axum, Tokio) · REST · WebSocket · OpenAPI |
+| **Backend** | Node.js · NestJS · Rust (Axum, Tokio) · Go (gRPC) · REST · WebSocket · OpenAPI |
 | **Data** | PostgreSQL · Prisma · sqlx · Redis · BullMQ |
 | **Mobile** | Android · Kotlin · Jetpack Compose · Room |
 | **DevOps** | Docker · GitHub Actions · Linux · Caddy · Nginx |
@@ -34,3 +34,4 @@ real tests and a green CI pipeline.
 | [**realtime-metrics-dashboard**](https://github.com/mhxtecnologia/realtime-metrics-dashboard) | Live dashboard fed by a WebSocket server: backoff reconnection, zod-validated messages, a bounded Zustand window and WCAG 2.2 AA verified by axe in light and dark themes | Next.js 15 · TypeScript · WebSocket · Zustand · Recharts · Playwright | [![CI](https://github.com/mhxtecnologia/realtime-metrics-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/mhxtecnologia/realtime-metrics-dashboard/actions/workflows/ci.yml) |
 | [**compose-notes-offline**](https://github.com/mhxtecnologia/compose-notes-offline) | Offline-first Android notes app: stateless Compose screens with unidirectional data flow, a Room migration proven on an emulator in CI, modular build with convention plugins and accessible UI tests | Kotlin · Jetpack Compose · Material 3 · Hilt · Room · Turbine | [![CI](https://github.com/mhxtecnologia/compose-notes-offline/actions/workflows/ci.yml/badge.svg)](https://github.com/mhxtecnologia/compose-notes-offline/actions/workflows/ci.yml) |
 | [**fastapi-job-queue**](https://github.com/mhxtecnologia/fastapi-job-queue) | Async job queue API: background workers with exponential-backoff retries, idempotency keys safe under concurrency, live progress over SSE and a Redis rate limit, tested against real PostgreSQL and Redis | Python · FastAPI · SQLAlchemy 2 · arq · Redis · testcontainers | [![CI](https://github.com/mhxtecnologia/fastapi-job-queue/actions/workflows/ci.yml/badge.svg)](https://github.com/mhxtecnologia/fastapi-job-queue/actions/workflows/ci.yml) |
+| [**go-grpc-orders**](https://github.com/mhxtecnologia/go-grpc-orders) | Order service with gRPC and REST from one contract, a transactional outbox to NATS JetStream with deduplication, EdDSA JWT auth scoped per customer and OpenTelemetry traces from the HTTP call to the published event | Go · gRPC · grpc-gateway · PostgreSQL · sqlc · NATS · OpenTelemetry | [![CI](https://github.com/mhxtecnologia/go-grpc-orders/actions/workflows/ci.yml/badge.svg)](https://github.com/mhxtecnologia/go-grpc-orders/actions/workflows/ci.yml) |
